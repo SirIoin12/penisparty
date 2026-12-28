@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "heldgrimoire"
+version = "1.0.0"
+displayName = "Held Grimoire"
+description = "A held, open spellbook for Iron's Spells 'n Spellbooks."
+
+[[dependencies.heldgrimoire]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.heldgrimoire]]
+modId = "irons_spellbooks"
+type = "required"
+ordering = "AFTER"
+side = "BOTH"
