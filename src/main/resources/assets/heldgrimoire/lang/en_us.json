@@ -1,0 +1,11 @@
+{
+  "item.heldgrimoire.grimoire": "Grimoire",
+  "text.heldgrimoire.empty": "Equip a spellbook to fill these pages",
+  "text.heldgrimoire.level": "Level %s",
+  "text.heldgrimoire.mana": "%s mana",
+  "text.heldgrimoire.ready": "Ready",
+  "text.heldgrimoire.cooldown": "Recharging...",
+  "text.heldgrimoire.no_mana": "Not enough mana",
+  "text.heldgrimoire.need_book": "You need to be holding your Grimoire",
+  "text.heldgrimoire.wrong_page": "Wrong page!"
+}
